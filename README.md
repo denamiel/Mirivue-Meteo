@@ -18,6 +18,14 @@ Un widget météo de bureau simple, lisible et configurable pour **KDE Plasma** 
 
 **KDE Plasma :** la version portable du KDE Store est gratuite pour un usage non commercial et ne requiert aucun module C++ externe spécifique. Elle a été qualifiée sur Fedora 45 et Arch Linux (Plasma 6.8.4), ainsi que sur Ubuntu 26.04 (Plasma 6.6.7), dans des environnements de test. L'édition RPM Fedora demeure disponible. Une installation utilisateur du Store masque l'édition RPM de même identifiant : si tu utilises déjà le RPM, ne supprime pas tes widgets ni leurs réglages. Le retour arrière en conservant le RPM a été testé. Voir la [fiche KDE Store](https://store.kde.org/p/2385891/) et le [code exact de la version portable](https://github.com/denamiel/Meteo-KDE/tree/2093c8f08dadea9bdc9da08d0c61bba6e3ac61ed).
 
+## Captures d’écran / Screenshots
+
+| Clair / Light | Sombre / Dark |
+| --- | --- |
+| [![Mirivue Météo, thème clair](captures/light-fr-daily.png)](captures/light-fr-daily.png) | [![Mirivue Météo, thème sombre](captures/dark-fr-daily.png)](captures/dark-fr-daily.png) |
+
+Captures réelles du plasmoïde portable KDE Store 0.2.0, avec des données météo de démonstration. / Actual screenshots of the KDE Store widget, using sample forecast data.
+
 ### Les fonctionnalités
 
 - Conditions actuelles, prévisions quotidiennes et horaires de MET Norway (met.no).

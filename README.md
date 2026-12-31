@@ -2,6 +2,8 @@
 
 # Mirivue Météo
 
+[🇫🇷 Français](#mirivue-météo) · [🇬🇧 English](#english) · [💬 Discussions et avis / Feedback](https://github.com/denamiel/Mirivue-Meteo/discussions)
+
 Un widget météo de bureau simple, lisible et configurable pour **KDE Plasma** et **Windows 11**. Les deux éditions partagent le même esprit : les informations essentielles au premier coup d'œil, sans compte dans l'application.
 
 ## Choisir son édition
@@ -27,10 +29,26 @@ Les éditions évoluent séparément ; leurs documentations précisent les fonct
 
 **Windows :** le code est public ; l’application reste provisoirement en test privé gratuit sur le Microsoft Store, accessible aux seuls comptes autorisés.
 
-## Sources et contributions
+## Communauté, sources et contributions
+
+- [**Discussions publiques : avis, questions et suggestions**](https://github.com/denamiel/Mirivue-Meteo/discussions), en français ou en anglais. Le [message d'accueil](https://github.com/denamiel/Mirivue-Meteo/discussions/1) est épinglé. Les commentaires de la [fiche KDE Store](https://store.kde.org/p/2385891/) restent également ouverts.
 
 Le code et les licences de chaque édition se trouvent dans son dépôt. Prévisions : [MET Norway](https://www.met.no/en). Pour signaler une anomalie, utilise les issues de l'édition concernée et ne publie pas de données personnelles.
 
 ## English
 
-Mirivue Météo is a simple, configurable desktop weather widget for KDE Plasma and Windows 11. Choose your platform above for source code, documentation and installation. The [KDE Store edition](https://store.kde.org/p/2385891/) is available free for non-commercial use and does not require a custom native module. The Windows Store distribution is currently restricted to private testers; source code is public.
+**A simple, configurable desktop weather widget for KDE Plasma and Windows 11.**
+
+- Current conditions and daily/hourly forecasts from [MET Norway](https://www.met.no/en).
+- Temperature, pressure, humidity, wind, daylight duration and sunrise/sunset.
+- Configurable display options, decimal temperatures and a frosted-glass effect.
+
+The [KDE Store edition 0.2.0](https://store.kde.org/p/2385891/) is free for non-commercial use and does not require a custom native C++ module. It was qualified in Fedora 45 and Arch Linux (Plasma 6.8.4) and Ubuntu 26.04 (Plasma 6.6.7) test environments. Configure a precise location manually, or search for a place using Open-Meteo on demand. The [signed Fedora COPR edition](https://copr.fedorainfracloud.org/coprs/pdenams/Meteo-KDE/) is also available. A user-installed Store widget takes precedence over the RPM edition with the same ID; existing settings should be preserved.
+
+The Windows Store distribution is currently restricted to private testers; source code is public. A new free public release is undergoing Microsoft certification. Public availability will be announced after it is verified.
+
+### Join the community
+
+- [**GitHub Discussions**](https://github.com/denamiel/Mirivue-Meteo/discussions): questions, feedback and suggestions in English or French.
+- [KDE Store comments](https://store.kde.org/p/2385891/).
+- Please report reproducible bugs to the [KDE](https://github.com/denamiel/Meteo-KDE/issues) or [Windows](https://github.com/denamiel/Mirivue-Meteo-Windows/issues) issue tracker, without personal data or precise location.
